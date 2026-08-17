@@ -1,0 +1,4 @@
+plugins:
+  - id: dsh-data-insight
+    name: dsh-data-insight
+    enabled: true

@@ -1,0 +1,50 @@
+{
+  "name": "dsh-data-insight",
+  "version": "0.1.0",
+  "description": "Data analysis toolkit for DeepSeek Harness — CSV profiling, anomaly detection, and data summarization",
+  "author": "ClaireXi99 <wangyingxiclaire@163.com>",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./lib/index.js",
+      "types": "./lib/index.d.ts"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit",
+    "test": "node test/smoke.mjs",
+    "prepare": "tsdown"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "data-analysis",
+    "csv",
+    "profiling"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ClaireXi99/dsh-data-insight.git"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=1.0.0",
+    "@deepseek-ai/dsh-tools": ">=0.1.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "latest",
+    "@deepseek-ai/dsh-tools": "next",
+    "tsdown": "^0.9.0",
+    "typescript": "^5.8.0"
+  },
+  "dsh": {
+    "bundle": true
+  }
+}

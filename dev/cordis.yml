@@ -1,0 +1,5 @@
+plugins:
+  - id: dsh-data-insight
+    name: dsh-data-insight
+    path: ../src/index.ts
+    enabled: true
